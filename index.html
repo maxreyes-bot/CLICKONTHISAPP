@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MRBEAST PICTURES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: repeating-linear-gradient(
+        135deg,
+        gold 0px,
+        #ffd700 30px,
+        #fffbe3 40px,
+        gold 70px
+      );
+      position: relative;
+      font-family: 'Luckiest Guy', cursive, sans-serif;
+      overflow-x: hidden;
+    }
+    /* Decorative MrBeast background images */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      opacity: 0.12;
+      background-image: url('https://i.imgur.com/PGNsT1y.png'); /* MrBeast handing out money PNG */
+      background-repeat: repeat;
+      background-size: 120px;
+      z-index: 0;
+    }
+    h1 {
+      text-align: center;
+      font-size: 3.5rem;
+      color: #b760fa;
+      margin-top: 40px;
+      text-shadow: 0 4px 12px #603090, 0 1px 0 #fffbe3;
+      letter-spacing: 4px;
+      position: relative;
+      z-index: 2;
+    }
+    .main-image-container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 60vh;
+      margin-top: 2vh;
+    }
+    .hover-img {
+      width: 370px;
+      height: 370px;
+      border-radius: 24px;
+      box-shadow: 0 8px 36px 0 #92660766, 0 1px 4px 2px #fff96666;
+      transition: transform 0.4s cubic-bezier(.22,1,.36,1), box-shadow 0.3s cubic-bezier(.22,1,.36,1);
+      object-fit: cover;
+      cursor: pointer;
+      display: block;
+      border: 7px solid #fffbe3;
+    }
+    .image-frame {
+      background: #ece9e6;
+      border-radius: 28px;
+      padding: 22px;
+      box-shadow: 0 0 0 6px #faf5c5, 0 0 30px 0 #cbac38aa;
+      display: inline-block;
+      transition: box-shadow 0.3s;
+    }
+    .image-frame:hover {
+      box-shadow: 0 0 0 12px #bf35e9, 0 0 50px 5px #cd9c38cc;
+    }
+    .hover-img {
+      transition: opacity 0.3s 0.05s, transform 0.3s;
+    }
+    .hover-img.chocolate {
+      position: absolute;
+      left: 0;
+      top: 0;
+      opacity: 0;
+      pointer-events: none;
+      filter: drop-shadow(0 0 24px #d57f11aa);
+      transform: scale(1.06) rotate(2deg);
+    }
+    .image-frame:hover .hover-img.chocolate {
+      opacity: 1;
+      pointer-events: auto;
+      transform: scale(1.18) rotate(-4deg);
+    }
+    .image-frame:hover .hover-img.mrbeast {
+      opacity: 0;
+      transform: scale(0.96) rotate(2deg);
+    }
+    @media (max-width: 600px) {
+      .hover-img, .main-image-container {
+        width: 220px;
+        height: 220px;
+      }
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>MRBEAST PICTURES</h1>
+  <div class="main-image-container">
+    <div class="image-frame">
+      <img class="hover-img mrbeast" src="candy-cane.jpg" alt="Candy Cane">
+      <img class="hover-img chocolate" src="chocolate-bar.jpg" alt="Chocolate Bar">
+    </div>
+  </div>
+</body>
+</html>
